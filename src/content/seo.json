@@ -1,0 +1,228 @@
+{
+ "title": "The Mascot: who's in the suit, how hot it gets, and who swung first",
+ "description": "An independent, cited guide to mascots: where the word comes from, who's inside, how hot it gets, what it pays, the fights, the lawsuits, Japan's thousands, the goat who lost his rank and the monkey who became mayor.",
+ "faq": [
+  {
+   "q": "Where does the word mascot come from?",
+   "a": "From mascoto, a Provençal word for a charm, and probably from masca, a witch. A French operetta, La Mascotte, made it famous in 1880."
+  },
+  {
+   "q": "Who was the first costumed mascot?",
+   "a": "Usually Mr. Met. A man from the ticket office first wore the costume in 1964."
+  },
+  {
+   "q": "How hot does it get inside a mascot costume?",
+   "a": "It can be more than 40 degrees Fahrenheit hotter than the air outside."
+  },
+  {
+   "q": "How much do mascots get paid?",
+   "a": "From about $40 a game to a reported $625,000 a year for Rocky of the Denver Nuggets. Many student mascots aren't paid."
+  },
+  {
+   "q": "How do mascots see?",
+   "a": "In many costumes, out through the character's mouth. The big eyes are for show."
+  },
+  {
+   "q": "Why don't mascots talk?",
+   "a": "A voice would turn the character into a person. It's the second rule they're taught, after keeping the head on."
+  },
+  {
+   "q": "How do you clean a mascot costume?",
+   "a": "The man inside the Phillie Phanatic sprays the head with vodka and water."
+  },
+  {
+   "q": "How much does a mascot costume cost?",
+   "a": "One large maker puts a custom suit at $3,000 to $5,000. It lasts three to five years."
+  },
+  {
+   "q": "Has a mascot ever been ejected from a game?",
+   "a": "Yes. Youppi, of the Montreal Expos, was thrown out in the 11th inning on August 23, 1989."
+  },
+  {
+   "q": "Did a mascot really become a mayor?",
+   "a": "Yes. Stuart Drummond, who played H'Angus the Monkey, was elected mayor of Hartlepool in 2002."
+  },
+  {
+   "q": "Who owns the Phillie Phanatic?",
+   "a": "The Phillies and the designers settled in 2021. The team can use the original and the 2020 version. The terms are private."
+  },
+  {
+   "q": "What was the first Olympic mascot?",
+   "a": "Shuss, a skier on one lightning-bolt leg, at Grenoble in 1968."
+  }
+ ],
+ "titles": {
+  "word": "Where does the word mascot come from? A witch, probably",
+  "luck": "The first baseball mascots were people: Eddie Bennett's story",
+  "dog": "Handsome Dan: the first live college mascot",
+  "head": "Who was the first costumed mascot? Mr. Met, 1964",
+  "chicken": "The San Diego Chicken: Ted Giannoulas and the Grand Hatching",
+  "own": "KGB v. Giannoulas: can you own a chicken suit?",
+  "phanatic": "Who designed the Phillie Phanatic, and what did it cost?",
+  "reclaim": "Why the Phillie Phanatic changed in 2020: the 35-year rule",
+  "inside": "What it's like inside a mascot costume",
+  "heat": "How hot is it inside a mascot costume?",
+  "smell": "How to clean a mascot costume: the vodka trick",
+  "hurt": "How dangerous is being a mascot? Injuries, counted",
+  "rules": "The rules of being a mascot: why they don't talk",
+  "pay": "How much do mascots make? NBA, minor league and college pay",
+  "job": "How to become a mascot: tryouts, hours and training",
+  "build": "How much does a mascot costume cost?",
+  "fights": "Mascot fights: Brutus and Rufus, the Duck, Lasorda, McGregor",
+  "ejected": "Youppi: the first mascot ejected from a baseball game",
+  "britain": "British football's worst-behaved mascots: Cyril the Swan and more",
+  "mayor": "H'Angus the Monkey: the mascot who was elected mayor",
+  "races": "The sausage race, Randall Simon and Teddy's 525 losses",
+  "hotdog": "Coomer v. Royals: the hot dog lawsuit, and other mascot cases",
+  "hated": "The Crazy Crab and Dandy: mascots that failed",
+  "gritty": "How Gritty was made, and what happened on his first day",
+  "japan": "Yuru-kyara: why Japan has a mascot for everything",
+  "otter": "Chiitan v. Susaki City: the otter who won in court",
+  "games": "Olympic and World Cup mascots, from Willie to Tina and Milo",
+  "army": "Military mascots: the demoted goat and the penguin general",
+  "live": "Which colleges still have live animal mascots?",
+  "names": "Native American mascots: the research, the changes and the fight",
+  "parks": "Disneyland's character union and Times Square's Elmos",
+  "brands": "Why companies kill their mascots: Duo, Mr. Peanut and Jack",
+  "kids": "How much does it cost to be a football mascot for a day?",
+  "fame": "What happened to the Mascot Hall of Fame?",
+  "odd": "Odd facts about mascots"
+ },
+ "noticed": [
+  [
+   "It smells of vodka in here",
+   "/smell/#how-do-you-clean-a-mascot-costume"
+  ],
+  [
+   "The eyes are looking at nothing",
+   "/inside/#what-is-it-like-inside-a-mascot-costume"
+  ],
+  [
+   "Someone's always walking next to it",
+   "/inside/#who-is-the-person-walking-next-to-the-mascot"
+  ],
+  [
+   "It never says a word",
+   "/rules/#why-don-t-mascots-talk"
+  ],
+  [
+   "The Phanatic looked wrong for a while",
+   "/reclaim/#what-s-different-about-the-2020-phanatic"
+  ],
+  [
+   "The Yankees don't have one",
+   "/hated/#did-the-yankees-ever-have-a-mascot"
+  ],
+  [
+   "Teddy never used to win",
+   "/races/#how-many-times-did-teddy-roosevelt-lose"
+  ],
+  [
+   "They locked up a bee",
+   "/ejected/#has-a-mascot-been-sent-off-in-soccer"
+  ],
+  [
+   "The Olympic one was a hat",
+   "/games/#why-was-the-paris-mascot-a-hat"
+  ],
+  [
+   "That bear is on everything in Japan",
+   "/japan/#why-is-kumamon-on-everything"
+  ],
+  [
+   "The goat outranks him",
+   "/army/#can-an-animal-have-a-military-rank"
+  ],
+  [
+   "My kid screamed at it",
+   "/rules/#what-scares-children-about-mascots"
+  ],
+  [
+   "The peanut died, then he was a baby",
+   "/brands/#which-brand-mascots-have-died"
+  ],
+  [
+   "Elmo isn't allowed to stand there",
+   "/parks/#is-there-a-law-about-costumed-characters-in-new-york"
+  ],
+  [
+   "Someone got hit with a hot dog",
+   "/hotdog/#can-you-sue-a-mascot"
+  ],
+  [
+   "That child paid to stand there",
+   "/kids/#how-much-does-it-cost-to-be-a-football-mascot"
+  ]
+ ],
+ "aliases": {
+  "where-does-the-word-mascot-come-from": "etymology meaning origin provencal french witch charm spell",
+  "the-comic-opera-that-made-it-famous": "audran operetta turkeys bettina musical",
+  "what-was-a-mascot-before-sports-got-hold-of-it": "hood ornament rabbit foot car pilots lucky charm",
+  "eddie-bennett-the-yankees-good-luck-charm": "hunchback batboy white sox 1919 superstition",
+  "what-was-the-first-live-college-mascot": "yale bulldog first",
+  "the-night-harvard-stole-the-bulldog": "kidnapped stolen prank lampoon statue feet hamburger meat",
+  "who-was-the-first-costumed-mascot": "first ever suit oldest baseball head mets",
+  "what-did-mr-met-do-in-2017": "middle finger rude gesture",
+  "who-was-the-san-diego-chicken": "famous chicken kgb radio padres giannoulas",
+  "the-grand-hatching": "egg stadium 1979",
+  "can-you-own-a-mascot-costume": "trademark copyright chicken lawsuit court",
+  "the-chicken-versus-the-purple-dinosaur": "barney parody lawsuit fair use",
+  "who-designed-the-phillie-phanatic": "philly fanatic green henson erickson muppet",
+  "why-does-the-phanatic-look-like-that": "snout nose belly megaphone tongue galapagos",
+  "why-did-the-phillie-phanatic-change-in-2020": "copyright termination new redesign legal",
+  "what-is-it-like-inside-a-mascot-costume": "see out mouth vision dark blind eyes",
+  "how-much-does-a-mascot-costume-weigh": "heavy pounds",
+  "who-is-the-person-walking-next-to-the-mascot": "handler minder escort bodyguard",
+  "how-hot-does-it-get-inside-a-mascot-costume": "temperature degrees sweat hot heat",
+  "how-do-mascots-stay-cool": "fan ice vest cooling air conditioning",
+  "how-do-you-clean-a-mascot-costume": "smell stink wash vodka odor febreze",
+  "how-dangerous-is-being-a-mascot": "injury hurt knee back gymnast",
+  "do-people-really-hit-mascots": "punch kick kids belly groin",
+  "why-don-t-mascots-talk": "silent mute never speak voice quiet",
+  "why-is-it-a-secret-who-s-inside": "identity anonymous who is",
+  "what-scares-children-about-mascots": "crying toddler afraid scared fear",
+  "how-much-do-nba-mascots-make": "salary rich rocky nuggets paid money",
+  "what-do-minor-league-and-college-mascots-earn": "salary wage paid per game scholarship",
+  "how-do-you-become-a-mascot": "career tryout audition apply job school",
+  "how-much-does-a-mascot-costume-cost": "price buy custom",
+  "what-are-mascot-costumes-made-of": "fur foam material",
+  "the-phanatic-and-tommy-lasorda": "dodgers manager fight dummy",
+  "the-duck-who-got-angry-about-push-ups": "oregon houston cougar fight suspended donald",
+  "the-two-year-plot-to-tackle-brutus-buckeye": "ohio state bobcat tackle attack revenge",
+  "did-conor-mcgregor-really-knock-out-a-mascot": "burnie miami heat ufc hospital punch spray",
+  "has-a-mascot-ever-been-ejected-from-a-baseball-game": "thrown out youppi expos pajamas umpire kicked out",
+  "what-happened-to-youppi-when-the-expos-left": "montreal canadiens hockey orange",
+  "who-was-cyril-the-swan": "swansea millwall lion head kicked",
+  "the-wolf-and-the-three-little-pigs": "bristol wolves fight half time",
+  "did-a-football-mascot-really-become-a-mayor": "hangus monkey election politician bananas stuart drummond",
+  "why-is-hartlepool-s-mascot-a-monkey": "hanged french spy shipwreck",
+  "who-started-the-sausage-race": "milwaukee brewers bratwurst hot dog",
+  "what-did-randall-simon-do-to-the-sausage": "bat hit italian pirates arrested",
+  "how-many-times-did-teddy-roosevelt-lose": "nationals presidents race washington losing streak",
+  "can-you-sue-a-mascot": "royals sluggerrr eye lawsuit injured hot dog",
+  "which-mascot-gets-sued-the-most": "phanatic hug lawsuit injuries",
+  "what-was-the-crazy-crab": "giants san francisco booed worst hated",
+  "did-the-yankees-ever-have-a-mascot": "dandy new york pinstripe mustache",
+  "who-designed-gritty": "flyers orange monster philadelphia eyes",
+  "did-gritty-punch-a-child": "assault boy police",
+  "what-is-a-yuru-kyara": "yuru-chara japan local character cute",
+  "how-much-money-does-kumamon-make": "black bear red cheeks sales kumamoto",
+  "who-is-chiitan": "otter turtle hat susaki rogue videos",
+  "which-olympic-mascot-went-to-space": "misha bear moscow soyuz",
+  "what-was-izzy-supposed-to-be": "atlanta blue whatizit",
+  "who-were-the-2026-world-cup-mascots": "maple zayu clutch moose jaguar eagle",
+  "why-was-billy-the-goat-demoted": "royal welsh army queen headbutt drummer",
+  "is-there-really-a-penguin-who-s-a-general": "nils olav norway edinburgh knighted",
+  "which-colleges-still-have-live-mascots": "animal bear tiger bulldog longhorn",
+  "what-happened-between-bevo-and-uga": "texas georgia charged sugar bowl bull dog",
+  "which-teams-changed-their-names": "redskins indians commanders guardians chiefs blackhawks",
+  "why-did-disneyland-s-characters-join-a-union": "mickey disney equity strike wage cast member",
+  "who-are-the-characters-in-times-square": "elmo batman tips new york photo scam",
+  "which-brand-mascots-have-died": "mr peanut kool-aid jack in the box duolingo owl",
+  "how-much-does-it-cost-to-be-a-football-mascot": "child walk out player premier league price",
+  "what-happens-to-the-person-in-the-dinosaur-suit": "gunnersaurus arsenal ozil sacked",
+  "where-is-the-mascot-hall-of-fame": "museum whiting indiana closed",
+  "what-is-the-fear-of-mascots-called": "phobia scared masklophobia",
+  "can-you-hire-one-for-a-wedding": "party book rent appearance birthday"
+ }
+}
