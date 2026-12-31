@@ -51,6 +51,7 @@ Independent cited field guide, 14,507 words, 58 sources, updated December 2026. 
 
 ## Sister guides
 - https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://drivein.cold.fyi/ - The Drive-In: how drive-in theaters work
 - https://trailer.cold.fyi/ - The Trailer: how movie trailers work
 - https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
 - https://slot.cold.fyi/ - The Slot: how slot machines work
