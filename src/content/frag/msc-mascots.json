@@ -1,0 +1,466 @@
+[
+ {
+  "name": "Handsome Dan",
+  "year": "1889",
+  "kind": "Live animal",
+  "place": "New Haven",
+  "detail": "Yale's bulldog. The original is in a glass case at the gym.",
+  "source_url": "https://en.wikipedia.org/wiki/Handsome_Dan"
+ },
+ {
+  "name": "The Royal Welsh goat",
+  "year": "1770s",
+  "kind": "Army",
+  "place": "Wales",
+  "detail": "Since 1844, a present from the king or queen.",
+  "source_url": "https://www.nam.ac.uk/explore/army-mascots"
+ },
+ {
+  "name": "Bevo",
+  "year": "2019",
+  "kind": "Live animal",
+  "place": "Texas",
+  "detail": "A 1,700-pound steer who went for Georgia's bulldog, or for a walk.",
+  "source_url": "https://www.cbsnews.com/amp/news/peta-end-live-animal-mascots-uga-bevo-sugar-bowl-texas-georgia"
+ },
+ {
+  "name": "Uga",
+  "year": "2019",
+  "kind": "Live animal",
+  "place": "Georgia",
+  "detail": "A bulldog in a red sweater. Pulled clear in time.",
+  "source_url": "https://www.cbsnews.com/amp/news/peta-end-live-animal-mascots-uga-bevo-sugar-bowl-texas-georgia"
+ },
+ {
+  "name": "Indy and Belle",
+  "year": "2023",
+  "kind": "Live animal",
+  "place": "Waco, Texas",
+  "detail": "Baylor's two black bears, from a wildlife park in Idaho.",
+  "source_url": "https://www.nbcwashington.com/news/sports/ncaaf/college-football-live-animal-mascots/4018500/"
+ },
+ {
+  "name": "Tom III",
+  "year": "2020",
+  "kind": "Live animal",
+  "place": "Memphis",
+  "detail": "The last live tiger at the University of Memphis.",
+  "source_url": "https://www.nbcwashington.com/news/sports/ncaaf/college-football-live-animal-mascots/4018500/"
+ },
+ {
+  "name": "Mr. Met",
+  "year": "1964",
+  "kind": "Baseball",
+  "place": "New York",
+  "detail": "A man from the ticket office in a giant baseball.",
+  "source_url": "https://en.wikipedia.org/wiki/Mr._Met"
+ },
+ {
+  "name": "Mrs. Met",
+  "year": "1975",
+  "kind": "Baseball",
+  "place": "New York",
+  "detail": "The first female mascot voted into the hall of fame, in 2026.",
+  "source_url": "https://en.wikipedia.org/wiki/Mr._Met"
+ },
+ {
+  "name": "Mettle the mule",
+  "year": "1979",
+  "kind": "Baseball",
+  "place": "New York",
+  "detail": "A brief experiment.",
+  "source_url": "https://en.wikipedia.org/wiki/Mr._Met"
+ },
+ {
+  "name": "The San Diego Chicken",
+  "year": "1974",
+  "kind": "Baseball",
+  "place": "San Diego",
+  "detail": "Hired for one promotion at the zoo.",
+  "source_url": "https://en.wikipedia.org/wiki/San_Diego_Chicken"
+ },
+ {
+  "name": "Slapshot",
+  "year": "1976",
+  "kind": "Hockey",
+  "place": "Philadelphia",
+  "detail": "One season. \"A disaster.\"",
+  "source_url": "https://africa.espn.com/nhl/story/_/id/27681058/from-mascot-meme-megastar-how-gritty-took-world"
+ },
+ {
+  "name": "Phillie Phanatic",
+  "year": "1978",
+  "kind": "Baseball",
+  "place": "Philadelphia",
+  "detail": "Green, pear-shaped, and built for $3,900.",
+  "source_url": "https://www.loeb.com/-/media/files/pdfs/philly-phanatic-psj.pdf"
+ },
+ {
+  "name": "Dandy",
+  "year": "1979",
+  "kind": "Baseball",
+  "place": "New York",
+  "detail": "The Yankees' one mascot in a suit. Kept to the upper decks.",
+  "source_url": "https://www.wbur.org/onlyagame/2019/07/12/phillie-phanatic-bonnie-erickson-yankees?mm-view=app"
+ },
+ {
+  "name": "Youppi",
+  "year": "1979",
+  "kind": "Baseball",
+  "place": "Montreal",
+  "detail": "Thrown out in his pajamas, then moved to hockey.",
+  "source_url": "https://en.wikipedia.org/wiki/Youppi!"
+ },
+ {
+  "name": "Crazy Crab",
+  "year": "1984",
+  "kind": "Baseball",
+  "place": "San Francisco",
+  "detail": "Made to be booed.",
+  "source_url": "https://www.mlb.com/news/the-crazy-crab-was-the-most-hated-mascot-in-sports-history"
+ },
+ {
+  "name": "Harvey the Hound",
+  "year": "1980s",
+  "kind": "Hockey",
+  "place": "Calgary",
+  "detail": "Often called the first in the National Hockey League. Lost his tongue to a coach.",
+  "source_url": "https://www.pressreader.com/canada/montreal-gazette/20150922/282024736059823"
+ },
+ {
+  "name": "The Racing Sausages",
+  "year": "1993",
+  "kind": "Baseball",
+  "place": "Milwaukee",
+  "detail": "Three foam suits, a gate, and no warning.",
+  "source_url": "https://www.mlb.com/news/brewers-sausage-race-history"
+ },
+ {
+  "name": "The Racing Presidents",
+  "year": "2006",
+  "kind": "Baseball",
+  "place": "Washington",
+  "detail": "Teddy lost 525 in a row.",
+  "source_url": "https://en.wikipedia.org/wiki/Presidents_Race"
+ },
+ {
+  "name": "Sluggerrr",
+  "year": "2009",
+  "kind": "Baseball",
+  "place": "Kansas City",
+  "detail": "A lion, a hot dog and two trials.",
+  "source_url": "https://www.nbcsports.com/mlb/news/the-hot-dog-throwing-mascot-case-has-gone-up-to-the-supreme-court-and-still-continues-on"
+ },
+ {
+  "name": "Gritty",
+  "year": "2018",
+  "kind": "Hockey",
+  "place": "Philadelphia",
+  "detail": "Monster D, without the wings.",
+  "source_url": "https://africa.espn.com/nhl/story/_/id/27681058/from-mascot-meme-megastar-how-gritty-took-world"
+ },
+ {
+  "name": "Rocky",
+  "year": "2023",
+  "kind": "Basketball",
+  "place": "Denver",
+  "detail": "Reported to be the best paid in the NBA.",
+  "source_url": "https://www.si.com/extra-mustard/2023/05/30/denver-nuggets-rocky-tops-list-highest-paid-nba-mascots"
+ },
+ {
+  "name": "Benny the Bull",
+  "year": "2023",
+  "kind": "Basketball",
+  "place": "Chicago",
+  "detail": "Reported at $400,000 a year.",
+  "source_url": "https://www.si.com/extra-mustard/2023/05/30/denver-nuggets-rocky-tops-list-highest-paid-nba-mascots"
+ },
+ {
+  "name": "Burnie",
+  "year": "2023",
+  "kind": "Basketball",
+  "place": "Miami",
+  "detail": "Hit twice by Conor McGregor, in aid of a pain relief spray.",
+  "source_url": "https://www.cbssports.com/nba/news/ufc-star-conor-mcgregor-sends-heat-mascot-burnie-to-hospital-with-powerful-punches-during-halftime-bit"
+ },
+ {
+  "name": "Brutus Buckeye",
+  "year": "2010",
+  "kind": "College",
+  "place": "Ohio",
+  "detail": "Tackled by a man who had waited two years.",
+  "source_url": "https://www.espn.com/college-sports/story/_/id/30146667/brutus-buckeye-viral-2010-bobcat-brouhaha-lives-legendary-laughable"
+ },
+ {
+  "name": "Rufus the Bobcat",
+  "year": "2010",
+  "kind": "College",
+  "place": "Ohio",
+  "detail": "The man who had waited two years.",
+  "source_url": "https://www.espn.com/college-sports/story/_/id/30146667/brutus-buckeye-viral-2010-bobcat-brouhaha-lives-legendary-laughable"
+ },
+ {
+  "name": "The Oregon Duck",
+  "year": "2007",
+  "kind": "College",
+  "place": "Oregon",
+  "detail": "Suspended for a game over push-ups.",
+  "source_url": "https://www.cbsnews.com/news/oregon-duck-suspended-for-mascot-melee"
+ },
+ {
+  "name": "Otto the Orange",
+  "year": "2023",
+  "kind": "College",
+  "place": "Syracuse",
+  "detail": "Shared by 12 to 15 students.",
+  "source_url": "https://wtop.com/news/2023/08/how-to-become-a-college-mascot"
+ },
+ {
+  "name": "Bucky Badger",
+  "year": "2023",
+  "kind": "College",
+  "place": "Wisconsin",
+  "detail": "You have to be able to ice skate.",
+  "source_url": "https://wtop.com/news/2023/08/how-to-become-a-college-mascot"
+ },
+ {
+  "name": "Cyril the Swan",
+  "year": "1998",
+  "kind": "Soccer",
+  "place": "Swansea",
+  "detail": "Couldn't answer the charges, being a swan.",
+  "source_url": "https://global.espn.com/football/story/_/id/37502337/rogues-gallery-furry-suits"
+ },
+ {
+  "name": "Wolfie",
+  "year": "1998",
+  "kind": "Soccer",
+  "place": "Wolverhampton",
+  "detail": "Fought three little pigs.",
+  "source_url": "https://global.espn.com/football/story/_/id/37502337/rogues-gallery-furry-suits"
+ },
+ {
+  "name": "H'Angus the Monkey",
+  "year": "1999",
+  "kind": "Soccer",
+  "place": "Hartlepool",
+  "detail": "His performer became the mayor.",
+  "source_url": "https://en.wikipedia.org/wiki/Monkey_hanger"
+ },
+ {
+  "name": "Chaddy the Owl",
+  "year": "2003",
+  "kind": "Soccer",
+  "place": "Oldham",
+  "detail": "Told off by the police.",
+  "source_url": "https://flashbak.com/?p=16034"
+ },
+ {
+  "name": "Deepdale Duck",
+  "year": "2011",
+  "kind": "Soccer",
+  "place": "Preston",
+  "detail": "Free the Preston One.",
+  "source_url": "https://global.espn.com/football/story/_/id/37502337/rogues-gallery-furry-suits"
+ },
+ {
+  "name": "Bertie Bee",
+  "year": "2013",
+  "kind": "Soccer",
+  "place": "Burnley",
+  "detail": "Held in a pen under the stand.",
+  "source_url": "https://global.espn.com/football/story/_/id/37502337/rogues-gallery-furry-suits"
+ },
+ {
+  "name": "Kingsley",
+  "year": "2015",
+  "kind": "Soccer",
+  "place": "Glasgow",
+  "detail": "Designed by David Shrigley. No criminal record.",
+  "source_url": "https://global.espn.com/football/story/_/id/37502337/rogues-gallery-furry-suits"
+ },
+ {
+  "name": "Gunnersaurus",
+  "year": "1993",
+  "kind": "Soccer",
+  "place": "London",
+  "detail": "Laid off, and back in about a month.",
+  "source_url": "https://www.goal.com/en/news/throwback-mesut-ozil-greatest-assist-pay-gunnersaurus-wages/bltd3263f80ea88d2f1"
+ },
+ {
+  "name": "World Cup Willie",
+  "year": "1966",
+  "kind": "Big events",
+  "place": "England",
+  "detail": "The first World Cup mascot.",
+  "source_url": "https://gulfnews.com/sport/football/world-cup/every-fifa-world-cup-mascot-from-1966-to-2026-and-their-stories-1.500563187"
+ },
+ {
+  "name": "Shuss",
+  "year": "1968",
+  "kind": "Big events",
+  "place": "Grenoble",
+  "detail": "The first Olympic one. Drawn in a night.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "Waldi",
+  "year": "1972",
+  "kind": "Big events",
+  "place": "Munich",
+  "detail": "A dachshund.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "Misha",
+  "year": "1980",
+  "kind": "Big events",
+  "place": "Moscow",
+  "detail": "A bear who had been to space.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "Izzy",
+  "year": "1996",
+  "kind": "Big events",
+  "place": "Atlanta",
+  "detail": "Izzy Whatizit, in full.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "Bing Dwen Dwen",
+  "year": "2022",
+  "kind": "Big events",
+  "place": "Beijing",
+  "detail": "A panda who sold like hotcakes.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "The Phryges",
+  "year": "2024",
+  "kind": "Big events",
+  "place": "Paris",
+  "detail": "Hats.",
+  "source_url": "https://amp.cnn.com/cnn/2024/07/08/style/olympic-mascot-design-history"
+ },
+ {
+  "name": "Tina and Milo",
+  "year": "2026",
+  "kind": "Big events",
+  "place": "Milan and Cortina",
+  "detail": "Two stoats.",
+  "source_url": "https://milanocortina2026.olympics.com/en/news/the-story-of-tina-and-milo-the-mascots-of-the-games"
+ },
+ {
+  "name": "Maple, Zayu and Clutch",
+  "year": "2026",
+  "kind": "Big events",
+  "place": "North America",
+  "detail": "A moose, a jaguar and an eagle.",
+  "source_url": "https://gulfnews.com/sport/football/world-cup/every-fifa-world-cup-mascot-from-1966-to-2026-and-their-stories-1.500563187"
+ },
+ {
+  "name": "Hikonyan",
+  "year": "2007",
+  "kind": "Japan",
+  "place": "Hikone",
+  "detail": "A castle turned 400 and started a craze.",
+  "source_url": "https://en.wikipedia.org/wiki/Yuru-kyara"
+ },
+ {
+  "name": "Kumamon",
+  "year": "2010",
+  "kind": "Japan",
+  "place": "Kumamoto",
+  "detail": "A bear anyone can use for free.",
+  "source_url": "https://en.wikipedia.org/wiki/Kumamon"
+ },
+ {
+  "name": "Shinjou-kun",
+  "year": "2016",
+  "kind": "Japan",
+  "place": "Susaki",
+  "detail": "The official otter. Won the national vote.",
+  "source_url": "https://en.wikipedia.org/wiki/Yuru-kyara"
+ },
+ {
+  "name": "Chiitan",
+  "year": "2018",
+  "kind": "Japan",
+  "place": "Susaki",
+  "detail": "The unofficial otter. Won in court.",
+  "source_url": "https://unseen-japan.com/chiitan-court-victory-susaki-city/"
+ },
+ {
+  "name": "Ororon Robo Mebius",
+  "year": "2010s",
+  "kind": "Japan",
+  "place": "Rumoi",
+  "detail": "Eight mascots in one.",
+  "source_url": "https://gulfnews.com/lifestyle/japans-cuddly-mascots-face-the-sack-1.1487069"
+ },
+ {
+  "name": "Katakkuri-chan",
+  "year": "2010s",
+  "kind": "Japan",
+  "place": "Asahikawa",
+  "detail": "Works for a prison.",
+  "source_url": "https://gulfnews.com/lifestyle/japans-cuddly-mascots-face-the-sack-1.1487069"
+ },
+ {
+  "name": "Sir Nils Olav",
+  "year": "1972",
+  "kind": "Army",
+  "place": "Edinburgh",
+  "detail": "A penguin. A major general since 2023.",
+  "source_url": "https://uk.news.yahoo.com/penguin-edinburgh-zoo-promoted-major-132817387.html"
+ },
+ {
+  "name": "William Windsor",
+  "year": "2006",
+  "kind": "Army",
+  "place": "Wales",
+  "detail": "A goat. Demoted for disobeying an order.",
+  "source_url": "https://en.wikipedia.org/wiki/William_Windsor_(goat)"
+ },
+ {
+  "name": "Watchman",
+  "year": "1949",
+  "kind": "Army",
+  "place": "Staffordshire",
+  "detail": "A bull terrier. Six of them so far.",
+  "source_url": "https://www.nam.ac.uk/explore/army-mascots"
+ },
+ {
+  "name": "Plassey",
+  "year": "1870",
+  "kind": "Army",
+  "place": "Dover",
+  "detail": "A tiger, and not on a chain.",
+  "source_url": "https://www.nam.ac.uk/explore/army-mascots"
+ },
+ {
+  "name": "Mr. Peanut",
+  "year": "2020",
+  "kind": "Brands",
+  "place": "United States",
+  "detail": "Died in an accident. Came back as a baby.",
+  "source_url": "https://www.marketplace.org/story/2025/02/14/the-duolingo-owl-has-died-why-corporations-love-killing-their-mascots"
+ },
+ {
+  "name": "Duo",
+  "year": "2025",
+  "kind": "Brands",
+  "place": "United States",
+  "detail": "The Duolingo owl. Hit by a Cybertruck.",
+  "source_url": "https://www.marketplace.org/story/2025/02/14/the-duolingo-owl-has-died-why-corporations-love-killing-their-mascots"
+ },
+ {
+  "name": "Jack",
+  "year": "2000s",
+  "kind": "Brands",
+  "place": "United States",
+  "detail": "Hit by a bus. Got better.",
+  "source_url": "https://www.marketplace.org/story/2025/02/14/the-duolingo-owl-has-died-why-corporations-love-killing-their-mascots"
+ }
+]

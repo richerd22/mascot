@@ -1,0 +1,146 @@
+[
+ {
+  "q": "What did the word behind \"mascot\" probably mean?",
+  "options": [
+   "A sailor",
+   "A witch",
+   "A goat",
+   "A mask"
+  ],
+  "answer": 1,
+  "why": "Masca, by way of a word for a charm.",
+  "section": "word"
+ },
+ {
+  "q": "Who first wore Mr. Met's head?",
+  "options": [
+   "A pitcher",
+   "An actor",
+   "A man from the ticket office",
+   "The owner's son"
+  ],
+  "answer": 2,
+  "why": "Daniel Reilly, in 1964.",
+  "section": "head"
+ },
+ {
+  "q": "What did a California court say about chicken suits?",
+  "options": [
+   "They're a trademark",
+   "Nobody should have a monopoly",
+   "They're a fire risk",
+   "Only zoos can have them"
+  ],
+  "answer": 1,
+  "why": "As a class, they're open to everyone.",
+  "section": "own"
+ },
+ {
+  "q": "How much did the Phillies first pay for the Phanatic's design and costume?",
+  "options": [
+   "$390",
+   "$3,900",
+   "$39,000",
+   "$390,000"
+  ],
+  "answer": 1,
+  "why": "They were offered the copyright for $1,300 more, and passed.",
+  "section": "phanatic"
+ },
+ {
+  "q": "Where are you often looking from inside the suit?",
+  "options": [
+   "The eyes",
+   "The nose",
+   "The mouth",
+   "A camera"
+  ],
+  "answer": 2,
+  "why": "It's lower than you'd think.",
+  "section": "inside"
+ },
+ {
+  "q": "What's in the Phanatic's spray bottle?",
+  "options": [
+   "Perfume",
+   "Vodka and water",
+   "Lemon juice",
+   "Holy water"
+  ],
+  "answer": 1,
+  "why": "For the head. He's a milk guy.",
+  "section": "smell"
+ },
+ {
+  "q": "What was Youppi wearing when he was thrown out?",
+  "options": [
+   "A tuxedo",
+   "Pajamas",
+   "Nothing",
+   "A Dodgers shirt"
+  ],
+  "answer": 1,
+  "why": "It was the 11th inning of 22.",
+  "section": "ejected"
+ },
+ {
+  "q": "What did H'Angus the Monkey's manifesto promise?",
+  "options": [
+   "Free bananas",
+   "Free parking",
+   "A new stadium",
+   "Fewer pigeons"
+  ],
+  "answer": 0,
+  "why": "For schoolchildren. He won.",
+  "section": "mayor"
+ },
+ {
+  "q": "How many races in a row did Teddy Roosevelt lose?",
+  "options": [
+   "25",
+   "125",
+   "325",
+   "525"
+  ],
+  "answer": 3,
+  "why": "From 2006 to 2012.",
+  "section": "races"
+ },
+ {
+  "q": "What did Rufus the Bobcat's performer plan for two years?",
+  "options": [
+   "A dance",
+   "A proposal",
+   "To tackle Brutus Buckeye",
+   "To quit"
+  ],
+  "answer": 2,
+  "why": "He missed the first time.",
+  "section": "fights"
+ },
+ {
+  "q": "Who can use Kumamon for free?",
+  "options": [
+   "Nobody",
+   "Only the railroad",
+   "Anyone promoting Kumamoto",
+   "The Bank of Japan"
+  ],
+  "answer": 2,
+  "why": "It was the making of him.",
+  "section": "japan"
+ },
+ {
+  "q": "What was a goat charged with in Cyprus in 2006?",
+  "options": [
+   "Theft",
+   "Disobeying a direct order",
+   "Desertion",
+   "Eating evidence"
+  ],
+  "answer": 1,
+  "why": "He lost a rank and got it back in September.",
+  "section": "army"
+ }
+]
