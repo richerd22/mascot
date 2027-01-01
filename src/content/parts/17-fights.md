@@ -30,7 +30,7 @@ On the bus to Columbus on September 18, 2010, he announced, "I'm gonna beat up B
 
 He missed. In front of 105,075 people he charged at midfield, bounced off, and lost his head. Brutus went on walking. So Rufus put himself back together, chased him to the end zone, jumped on him from behind and started swinging.[^bobcat]
 
-He was banned from Ohio University athletics for good. Ohio State won 43-7. "Obviously," said the Ohio coach, "we needed to tackle the guy with the ball, not the mascot."[^bobcat]
+He was banned from Ohio University athletics for good. Ohio State won 43-7. The Ohio coach pointed out that it was the man with the ball they were supposed to tackle.[^bobcat]
 
 ### Did Conor McGregor really knock out a mascot?
 

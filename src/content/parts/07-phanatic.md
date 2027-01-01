@@ -6,7 +6,7 @@
 
 Bonnie Erickson and Wayde Harrison. In 1978 the Phillies wanted a mascot and asked Jim Henson, and Henson sent them to Erickson.[^wbur][^phan]
 
-The team already had two, Phil and Phillis, a pair of figures from colonial times. Erickson's verdict was that they were "really not very performable."[^wbur]
+The team already had two, Phil and Phillis, a pair of figures from colonial times. Erickson didn't think anyone could do much with them.[^wbur]
 
 ### Why does the Phanatic look like that?
 

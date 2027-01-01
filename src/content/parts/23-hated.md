@@ -18,7 +18,7 @@ Players joined in. One of the Giants' own pitchers used to spit minty chewing to
 
 ### Who was inside the crab?
 
-Wayne Doba, an actor and dancer who had already played the monster in a horror film, *The Funhouse*. He did about 75 games. He said that playing the most hated mascot was like "playing the vampire in a movie."[^crab]
+Wayne Doba, an actor and dancer who had already played the monster in a horror film, *The Funhouse*. He did about 75 games. He compared being the most hated mascot to playing the villain in a horror film.[^crab]
 
 It ended when a San Diego player tackled him from behind and hurt his back. Doba sued the Padres and settled for $2,000.[^crab] The Giants lost 96 games that year, the worst record in baseball, so the crab wasn't even the thing people were angriest about.
 
@@ -32,10 +32,10 @@ Doba has never been asked to be in it. He's said that he'd go tomorrow.[^crab]
 
 They had [a boy for luck](/luck/) in the 1920s. They had one in a suit for a few seasons, and it isn't something they bring up. His name was Dandy. He came from [the Phanatic's designers](/phanatic/), and he was large and pinstriped, with a red handlebar mustache and a hat that spun.[^wbur]
 
-He'd have been unlucky in any season. On July 10, 1979, a few weeks before he was due, one of the Yankees chased the San Diego Chicken around a field in Seattle and threw a glove at him. The owner, George Steinbrenner, took the player's side: "Those things don't belong on the field."[^wbur] He'd already ordered one.
+He'd have been unlucky in any season. On July 10, 1979, a few weeks before he was due, one of the Yankees chased the San Diego Chicken around a field in Seattle and threw a glove at him. The owner, George Steinbrenner, took the player's side and said mascots had no business out there.[^wbur] He'd already ordered one.
 
 ### Why did Dandy disappear?
 
 Soon after he appeared, the Yankees' captain, Thurman Munson, was killed in a plane crash. Munson had a famous mustache. People thought the mascot was meant to be him.[^wbur]
 
-Dandy was kept to the upper decks, without the escort his makers had asked for. After a few seasons the contract ran out and nobody renewed it.[^wbur] "Everybody fails," said Bonnie Erickson, who had also made the most popular mascot in America.[^wbur]
+Dandy was kept to the upper decks, without the escort his makers had asked for. After a few seasons the contract ran out and nobody renewed it.[^wbur] Bonnie Erickson, who had also made the most popular mascot in America, was relaxed about it. Everyone has a flop.[^wbur]

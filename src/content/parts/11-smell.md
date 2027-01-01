@@ -6,7 +6,7 @@
 
 The part everyone asks about is the head, which is big, padded, and has had a face in it for three hours.
 
-Tom Burgoyne's recipe for the Phanatic is "half-and-half, maybe a third vodka, the rest water," in a spray bottle, straight onto the inside of the head.[^whyy] Before that caught on, people used Lysol or Febreze. Now, he says, vodka is a big thing in the mascot world.[^whyy]
+Tom Burgoyne's recipe for the Phanatic is somewhere between a third and a half vodka, and the rest water, in a spray bottle, straight onto the inside of the head.[^whyy] Before that caught on, people used Lysol or Febreze. Now, he says, vodka is a big thing in the mascot world.[^whyy]
 
 It's not for drinking. "He's a milk guy," Burgoyne says of the Phanatic.[^whyy]
 

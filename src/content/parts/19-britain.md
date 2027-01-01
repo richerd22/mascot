@@ -16,7 +16,7 @@ In 2005 he got married on the pitch, to a swan named Cybil.[^cyril] It seems to 
 
 In November 1998, at half time in Bristol, Wolfie from Wolverhampton Wanderers got into a fight with three pigs who belonged to a sponsor, a company called Coldseal. The dispute was about a ball. Stewards pulled them apart, a cat helped, and all of them were thrown out.[^rogues]
 
-The company called Wolfie "a known troublemaker."[^rogues] At his next home game he came out to the music from *Rocky*.
+The company let it be known that Wolfie had a record.[^rogues] At his next home game he came out to the music from *Rocky*.
 
 Everyone there had read the book, and nobody had learned anything from it.
 

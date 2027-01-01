@@ -18,7 +18,7 @@ The American Psychological Association has recommended retiring these mascots si
 
 - **Washington's football team** dropped its old name in 2020. It's now the Commanders.
 - **Cleveland's baseball team** announced later that year that it would change, and became the Guardians.[^names]
-- **Kansas City's Chiefs and Chicago's Blackhawks** have kept theirs. The Chiefs banned headdresses and face paint at games. They haven't banned the "tomahawk chop."[^names]
+- **Kansas City's Chiefs and Chicago's Blackhawks** have kept theirs. The Chiefs banned headdresses and face paint at games. They haven't banned the tomahawk chop.[^names]
 
 ### How many schools still have Native mascots?
 
@@ -28,7 +28,7 @@ Maine, Oregon, Washington, Colorado and New York have laws or directives that ba
 
 ### What happened to the mascot debate in 2025?
 
-It went back into national politics. President Trump said that he might hold up a new stadium deal unless Washington's team took its old name back. A White House spokesman said that "the days of political correctness and cancel culture are over." The Education Secretary said that it was "neither legal nor right" to prohibit Native American mascots, and her department opened an investigation into a district on Long Island that was retiring one.[^names]
+It went back into national politics. President Trump said that he might hold up a new stadium deal unless Washington's team took its old name back. A White House spokesman said that political correctness and cancel culture were finished. The Education Secretary said that prohibiting Native American mascots was wrong and against the law, and her department opened an investigation into a district on Long Island that was retiring one.[^names]
 
 ### Do any teams have a Native nation's permission?
 

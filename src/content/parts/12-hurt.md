@@ -23,7 +23,7 @@ It makes sense once you think about it. Both do flips on a hard floor. Only one 
 
 All the time. They think of it as hitting a cushion. Children aim for the stomach and tend to miss low.[^hruby] One performer told a reporter in 2002 that he wore a cup to every game.[^sischool]
 
-Grown men are worse. In 1995 a drunk, off-duty policeman did $500 worth of damage to the Bird.[^hruby] Erin Blank, who worked for teams in Washington and Detroit, was groped outside a World Cup match in 1994. She'd also been headlocked, and jumped on by a pile of people.[^hruby]
+Grown men are worse. In 1995 a drunk, off-duty policeman did $500 worth of damage to the Bird.[^hruby] A woman who worked for teams in Washington and Detroit was groped outside a World Cup match in 1994. She'd also been headlocked, and jumped on by a pile of people.[^hruby]
 
 ### Why don't mascots hit back?
 

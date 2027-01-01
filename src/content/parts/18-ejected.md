@@ -26,5 +26,5 @@ That made him the first mascot to switch between two of the big North American l
 
 More than one.
 
-- **Deepdale Duck**, of Preston North End, was marched away in 2011 for getting on the nerves of the Derby goalkeeper. The next weekend Sheffield United's mascot appeared with a sign that said "Free the Preston One."[^rogues][^flashbak]
+- **Deepdale Duck**, of Preston North End, was marched away in 2011 for getting on the nerves of the Derby goalkeeper. The next weekend Sheffield United's mascot appeared with a sign calling for his release.[^rogues][^flashbak]
 - **Bertie Bee**, of Burnley, was sent off in October 2013 for offering the linesman a pair of imaginary glasses. He was put in a holding pen under the stand.[^rogues] ESPN counts it as jail time.

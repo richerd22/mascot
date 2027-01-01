@@ -21,7 +21,7 @@ Mr. Met stood there and was friendly. [The Chicken](/chicken/) did material.
 
 Mr. Met faded away in the 1970s. In 1979 the team briefly had a live mule named Mettle.[^met] It was not a success, and there's no reason to think the mule enjoyed it either.
 
-What brought Mr. Met back was a letter-writer. In 1992 a fan named Lois Kaufmann asked the team to revive him, and in 1994 it did, as part of a promotion with Nickelodeon.[^met]
+What brought Mr. Met back was a letter-writer. In 1992 a fan asked the team to revive him, and in 1994 it did, as part of a promotion with Nickelodeon.[^met]
 
 ### What did Mr. Met do in 2017?
 

@@ -38,6 +38,6 @@ Heat illness covers everything from cramps to an emergency. If someone in a suit
 
 ### Does ice in the costume work?
 
-Not for long. For years Tom Burgoyne, who has been the Phanatic since the late 1980s, wore bags of ice around his middle. They "turned to hot water after five minutes," he said, and he doubted they'd done any good at all.[^whyy]
+Not for long. For years Tom Burgoyne, who has been the Phanatic since the late 1980s, wore bags of ice around his middle. Five minutes in, he said, he was wearing bags of hot water, and he doubted they'd done any good at all.[^whyy]
 
 His idea of perfect mascot weather is any day in October.[^whyy]
